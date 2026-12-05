@@ -6,8 +6,10 @@
 <p><sub>RECRUITER SIGNAL BRIEF · aka-chinkz</sub></p>
 <h1>aka-chinkz</h1>
 <h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<p>I'm a CS student and i love to code:)</p>
+<p><strong>● 🔭 I work at Hashedin by Deloitte as a SWE
+💯 I’m currently trying to get really good at competitive programming, simultaneously building projects and working POCs.
+⚡ Fun fact: I play CS2 and completely destroy the server.></p>
 
 <p><a href="https://github.com/aka-chinkz">GitHub</a></p>
 </td>
