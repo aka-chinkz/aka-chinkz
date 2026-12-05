@@ -3,8 +3,14 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
 
+- 💻 Passionate about <strong>Data Structures & Algorithms (DSA)</strong> and <strong>Competitive Programming</strong> .
+
+- 💡 Driven by the mindset of identifying real-world business problems and transforming ideas into impactful solutions through technology, creativity, and innovation.
+
+- 🏋️ A powerlifting enthusiast who believes in discipline, consistency, and pushing beyond limits — both inside and outside the gym.
+
+- 🔥 Always learning, building, competing, and striving to become a better version of myself.
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <!-- <img src="https://www.gitskins.com/api/section/stats?username=aka-chinkz&theme=github-dark&mode=dark" alt="aka-chinkz's GitHub Stats" width="49%" /> -->
